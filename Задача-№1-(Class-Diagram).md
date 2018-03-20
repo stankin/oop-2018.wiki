@@ -18,8 +18,17 @@
 ![UML диаграмма](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML.jpg)
 
 ### Описание контрольных примеров (JSON)
-<summary>Информация об авторе</summary>
-   <p>Бендер Родригез</p>
+<div class="NavFrame">
+  <div class="NavHead">
+    Заголовок
+  </div>
+  <div class="NavContent">
+     Содержание
+  </div>
+  <div class="NavPic">
+     Изображение
+  </div>
+</div>
 ```json
 {
   "mxGraphModel": {
