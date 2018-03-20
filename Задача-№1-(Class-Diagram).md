@@ -18,7 +18,7 @@
 ![UML диаграмма](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML.jpg)
 
 ### Описание контрольных примеров (JSON)
-'''
+```json
 {
   "mxGraphModel": {
     "-dx": "1426",
@@ -599,7 +599,7 @@
     }
   }
 }
-'''
+```
 
 ### Дополнительные материалы
 1. [Диаграммы классов в PlantUML](http://plantuml.com/class-diagram)
