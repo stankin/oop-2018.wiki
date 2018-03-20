@@ -19,7 +19,7 @@
 
 ### Описание контрольных примеров (JSON)
 <details>
-  <summary>Json-код</summary>
+  <summary>JSON-код</summary>
 
 ```json
 {
