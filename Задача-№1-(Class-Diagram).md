@@ -19,9 +19,8 @@
 
 ### Описание контрольных примеров (JSON)
 <details>
-  <summary>Click to expand</summary>
-  whatever
-</details>
+  <summary>Json-код</summary>
+
 ```json
 {
   "mxGraphModel": {
@@ -564,6 +563,9 @@
   }
 }
 ```
+
+</details>
+
 
 ### Дополнительные материалы
 1. [Диаграммы классов в PlantUML](http://plantuml.com/class-diagram)
