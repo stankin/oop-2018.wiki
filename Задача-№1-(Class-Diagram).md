@@ -47,8 +47,6 @@
         {
           "-id": "33",
           "-value": "Студент",
-          "-style": "swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;swimlaneFillColor=#ffffff;",
-          "-vertex": "1",
           "-parent": "1",
           "mxGeometry": {
             "-x": "350",
@@ -61,7 +59,6 @@
         {
           "-id": "37",
           "-value": "ФИО : String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "33",
           "mxGeometry": {
@@ -74,7 +71,6 @@
         {
           "-id": "34",
           "-value": "НомерЗачётки: Integer",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "33",
           "mxGeometry": {
@@ -87,7 +83,6 @@
         {
           "-id": "38",
           "-value": "СреднийБалл:Integer",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "33",
           "mxGeometry": {
@@ -100,7 +95,6 @@
         {
           "-id": "39",
           "-value": "Телефон : String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "33",
           "mxGeometry": {
@@ -112,7 +106,6 @@
         },
         {
           "-id": "35",
-          "-style": "line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "33",
           "mxGeometry": {
@@ -125,7 +118,6 @@
         {
           "-id": "36",
           "-value": "Записаться()",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "33",
           "mxGeometry": {
@@ -138,7 +130,6 @@
         {
           "-id": "40",
           "-value": "ПолучитьКурс()",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "33",
           "mxGeometry": {
@@ -151,7 +142,6 @@
         {
           "-id": "49",
           "-value": "Группа",
-          "-style": "swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;swimlaneFillColor=#ffffff;",
           "-vertex": "1",
           "-parent": "1",
           "mxGeometry": {
@@ -165,7 +155,6 @@
         {
           "-id": "50",
           "-value": "Название: String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "49",
           "mxGeometry": {
@@ -178,7 +167,6 @@
         {
           "-id": "51",
           "-value": "НомерНаправления: Integer",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "49",
           "mxGeometry": {
@@ -191,7 +179,6 @@
         {
           "-id": "52",
           "-value": "Староста: String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "49",
           "mxGeometry": {
@@ -203,7 +190,6 @@
         },
         {
           "-id": "54",
-          "-style": "line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "49",
           "mxGeometry": {
@@ -216,7 +202,6 @@
         {
           "-id": "55",
           "-value": "Создать()",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "49",
           "mxGeometry": {
@@ -229,7 +214,6 @@
         {
           "-id": "57",
           "-value": "Преподаватель",
-          "-style": "swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;swimlaneFillColor=#ffffff;",
           "-vertex": "1",
           "-parent": "1",
           "mxGeometry": {
@@ -243,7 +227,6 @@
         {
           "-id": "58",
           "-value": "ФИО : String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "57",
           "mxGeometry": {
@@ -256,7 +239,6 @@
         {
           "-id": "59",
           "-value": "Зарплата: Integer",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "57",
           "mxGeometry": {
@@ -269,7 +251,6 @@
         {
           "-id": "60",
           "-value": "Адрес: string",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "57",
           "mxGeometry": {
@@ -282,7 +263,6 @@
         {
           "-id": "64",
           "-value": "Телефон : String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "57",
           "mxGeometry": {
@@ -294,7 +274,6 @@
         },
         {
           "-id": "61",
-          "-style": "line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "57",
           "mxGeometry": {
@@ -307,7 +286,6 @@
         {
           "-id": "73",
           "-value": "Курс",
-          "-style": "swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;swimlaneFillColor=#ffffff;",
           "-vertex": "1",
           "-parent": "1",
           "mxGeometry": {
@@ -321,7 +299,6 @@
         {
           "-id": "74",
           "-value": "Название: String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "73",
           "mxGeometry": {
@@ -334,7 +311,6 @@
         {
           "-id": "75",
           "-value": "Номер: Integer",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "73",
           "mxGeometry": {
@@ -347,7 +323,6 @@
         {
           "-id": "76",
           "-value": "Стоимость: String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "73",
           "mxGeometry": {
@@ -360,7 +335,6 @@
         {
           "-id": "81",
           "-value": "Преподаватель: String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "73",
           "mxGeometry": {
@@ -372,7 +346,6 @@
         },
         {
           "-id": "77",
-          "-style": "line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "73",
           "mxGeometry": {
@@ -384,9 +357,7 @@
         },
         {
           "-id": "78",
-          "-value": "ДобавитьСтудента()
-",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
+          "-value": "ДобавитьСтудента()",
           "-vertex": "1",
           "-parent": "73",
           "mxGeometry": {
@@ -398,9 +369,7 @@
         },
         {
           "-id": "79",
-          "-value": "УдалитьСтудента()
-",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
+          "-value": "УдалитьСтудента()",
           "-vertex": "1",
           "-parent": "73",
           "mxGeometry": {
@@ -413,7 +382,6 @@
         {
           "-id": "80",
           "-value": "Записан",
-          "-style": "endArrow=classic;html=1;entryX=0;entryY=0.161;entryPerimeter=0;exitX=1;exitY=0.079;exitPerimeter=0;",
           "-edge": "1",
           "-parent": "1",
           "-source": "33",
@@ -443,7 +411,6 @@
         {
           "-id": "82",
           "-value": "НаходитсяВ",
-          "-style": "endArrow=classic;html=1;entryX=1.011;entryY=0.116;entryPerimeter=0;exitX=-0.006;exitY=0.1;exitPerimeter=0;",
           "-edge": "1",
           "-parent": "1",
           "-source": "33",
@@ -473,7 +440,6 @@
         {
           "-id": "95",
           "-value": "Прохождение курса",
-          "-style": "swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;swimlaneFillColor=#ffffff;",
           "-vertex": "1",
           "-parent": "1",
           "mxGeometry": {
@@ -487,7 +453,6 @@
         {
           "-id": "96",
           "-value": "НазваниеКурса : String",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "95",
           "mxGeometry": {
@@ -500,7 +465,6 @@
         {
           "-id": "99",
           "-value": "Оценка: Integer",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "95",
           "mxGeometry": {
@@ -512,7 +476,6 @@
         },
         {
           "-id": "97",
-          "-style": "line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "95",
           "mxGeometry": {
@@ -525,7 +488,6 @@
         {
           "-id": "98",
           "-value": "ПолучитьБалл()",
-          "-style": "text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;",
           "-vertex": "1",
           "-parent": "95",
           "mxGeometry": {
@@ -538,7 +500,6 @@
         {
           "-id": "100",
           "-value": "Проходит",
-          "-style": "endArrow=classic;html=1;exitX=0.017;exitY=1.192;exitPerimeter=0;entryX=1.006;entryY=0.1;entryPerimeter=0;",
           "-edge": "1",
           "-parent": "1",
           "-source": "98",
@@ -568,7 +529,6 @@
         {
           "-id": "101",
           "-value": "Преподаёт",
-          "-style": "endArrow=classic;html=1;exitX=1.017;exitY=0.022;exitPerimeter=0;entryX=0;entryY=0.079;entryPerimeter=0;",
           "-edge": "1",
           "-parent": "1",
           "-source": "57",
