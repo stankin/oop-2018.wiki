@@ -1,5 +1,5 @@
 ### Разработчики:
-* [Адамова Юлия](https://github.com/YuliaAdamova/projectIS/wiki/SWOT-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7), ИДБ-14-14
+* [Адамова Юлия](https://github.com/YuliaAdamova/projectIS), ИДБ-14-14
 * [Репин Станислав](https://github.com/Stasofan/RepositForOOPLab), ИДБ-14-14
 * [Пономарев Артур](https://github.com/YuliaAdamova/projectIS/wiki/SWOT-%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7), ИДБ-14-14
 
