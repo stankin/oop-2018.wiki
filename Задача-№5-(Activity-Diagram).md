@@ -2,6 +2,9 @@
 * [Коротков А.](http://github.com/Zato4ka/Laba), ИДБ-14-14
 * [Трубаев И.](http://github.com/grioz/laba), ИДБ-14-14
 * [Лебедева Марина](https://ooymarinaa.github.io/), ИДБ-14-14
+* [Мартышов Михаил](https://github.com/martishovmmm/martishovmmm.github.io), ИДБ-14-12
+* [Романов Никита](Rolliks-nik.github.io), ИДБ-14-12
+
 
 ### Постановка задачи: Дополнить модель данными для использования диаграммы деятельности (с плавательными дорожками)
 
