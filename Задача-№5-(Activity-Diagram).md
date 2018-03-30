@@ -166,4 +166,4 @@ var cart =  {
 
 alert ( JSON.stringify( cart ) );
 
-</script
+</script>
