@@ -29,3 +29,141 @@ _**Простые и ветвящиеся последовательные пе�
 
 Обычно диаграммы деятельности содержат только **стрелки, показывающие переходы управления**. Для отображения потоков данных требуется использование дополнительных элементов (стереотипов), отображающих передаваемые объекты или используемые хранилища.
 
+**Пример**
+
+![](https://pp.userapi.com/c840223/v840223391/8b30c/olP0dafbBQA.jpg)
+
+**JSON**
+```json
+{
+  "title": "Производство",
+  "contents": [
+
+    {
+      "title": "Проектирование",
+      "Id": "Stage1",
+      "contents": [
+        {
+          "schemeId": "1",
+          "schemeName": "1",
+          "author": [
+            {
+              "Name": "Тарас Панис",
+              "Personal code": "1",
+              "Position": "Designer"
+            }
+          ],
+          "assemblyUnits": [
+            {
+              "unitId": "1",
+              "unitName": "Name1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Сборка",
+      "Id": "Stage2",
+      "depends_on":"Stage1",
+      "contents": [
+        {
+          "schemeId": "1",
+          "schemeName": "1",
+          "author": [
+            {
+              "Name": "Богдан Коврига",
+              "Personal code": "2",
+              "Position": "Engineer"
+            }
+          ],
+          "mechanismName": "ToshibaMX500",
+          "BatchOfDetailsId": "1",
+          "details": [
+            {
+              "DetailId": "1",
+              "DetailName": "Body",
+              "Quantity": "1"
+            },
+            {
+              "DetailId": "2",
+              "DetailName": "Display",
+              "Quantity": "1"
+            },
+            {
+              "DetailId": "3",
+              "DetailName": "Camera",
+              "Quantity": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Тестирование",
+      "Id": "Stage3",
+      "depends_on":"Stage1",
+      "contents": [
+        {
+          "schemeId": "1",
+          "schemeName": "1",
+          "author": [
+            {
+              "Name": "Николай Селиванов",
+              "Personal code": "3",
+              "Position": "Tester"
+            }
+          ],
+          "mechanismName": "ToshibaTE9000",
+          "assembly units": [
+            {
+              "unitId": "1",
+              "unitName": "Name1"
+            }
+          ],
+          "phone": [
+            {
+              "phoneId": "1",
+              "phoneName": "Name"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+```
+
+**JSON-parse Пример javascripta, выводящего все содержимое в одну строку**
+
+```json
+<script type="text/javascript">
+ 
+var cart =  {
+      "title": "Проектирование",
+      "Id": "Stage1",
+      "contents": [
+        {
+          "schemeId": "1",
+          "schemeName": "1",
+          "author": [
+            {
+              "Name": "Тарас Панис",
+              "Personal code": "1",
+              "Position": "Designer"
+            }
+          ],
+          "assemblyUnits": [
+            {
+              "unitId": "1",
+              "unitName": "Name1"
+            }
+          ]
+        }
+      ]
+    }
+
+alert ( JSON.stringify( cart ) );
+
+</script>
