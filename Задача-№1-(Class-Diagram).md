@@ -14,7 +14,7 @@
 * имена выходных стрелок становятся именами типов возвращаемых значений операций (методов)
 
 ### Иллюстрация решения (диаграмма UML)
-(https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML%20N2.jpg)
+!(https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML%20N2.jpg)
 ![UML диаграмма](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML.jpg)
 
 ### Описание контрольных примеров (JSON)
