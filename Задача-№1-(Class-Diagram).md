@@ -1,8 +1,7 @@
 ### Разработчики:
 * [Варварюк А.В.](https://varvariuca.github.io/), ИДБ-14-12
-* [Игнатьев М.Ю.](https://ignatevm.github.io/), ИДБ-14-12
 * [Номерова А.В.](https://annie-kelyas.github.io/), ИДБ-14-12
-* [Матвеев А.С.](https://keklgar.github.io/), ИДБ-14-13
+* [Игнатьев М.Ю.](https://ignatevm.github.io/), ИДБ-14-12
 
 ### Постановка задачи: Преобразовать блоки (activities) F1, F2, F3 к виду диаграммы классов UML (с параметрическими методами)
 
@@ -15,6 +14,7 @@
 * имена выходных стрелок становятся именами типов возвращаемых значений операций (методов)
 
 ### Иллюстрация решения (диаграмма UML)
+![UML диаграмма](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML%20N2.jpg)
 ![UML диаграмма](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML.jpg)
 
 ### Описание контрольных примеров (JSON)
