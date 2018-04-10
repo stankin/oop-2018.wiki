@@ -21,7 +21,6 @@
 <details>
   <summary>JSON-код </summary>
 JSON-код для прямоугольников с текстом<br>
-{<br>
 "rectangle":<br>
    [{"UL":"10", "UR":"210", "DL":"60", "DL":"210", "Tx":"P1_1"}, <br>
     {"UL":"60", "UR":"210", "DL":"110", "DL":"210", "Tx":""},<br>
@@ -29,6 +28,16 @@ JSON-код для прямоугольников с текстом<br>
 ]<br>
 }<br>
 </details>
+
+<details>
+<summary>JS-код </summary>
+var c=document.getElementById("myCanvas");<br>
+var ctx=c.getContext("2d");<br>
+ctx.rect(20,20,150,100);<br>
+ctx.stroke();<br>
+</details>
+<br>
+
 
 
 ### Дополнительные материалы
