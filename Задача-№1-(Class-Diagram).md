@@ -31,14 +31,20 @@ JSON-код для прямоугольников с текстом<br>
 
 <details>
 <summary>JS-код </summary>
+
 ```
+
 <script>
 var p1,p2,p3,p4;
+
+//Функция рисования
 function draw(x1,y1,x2,y2) 
 {
 p1=x1; p2=y1; p3=x2; p4=y2;
 var cx = document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
 }
+
+//Функция проверки
 function unit_test()
 {
 if (p1==10 && p2==20 && p3==160 && p4==160) 
@@ -46,7 +52,9 @@ if (p1==10 && p2==20 && p3==160 && p4==160)
 {alert('Тест не пройден');}
 }
 </script>
+
 ```
+
 </details>
 <br>
 
