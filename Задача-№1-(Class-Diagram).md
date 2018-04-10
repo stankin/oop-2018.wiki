@@ -31,8 +31,8 @@ JSON-код для прямоугольников с текстом<br>
 
 <details>
 <summary>JS-код </summary>
+```
 <script>
-
 var p1,p2,p3,p4;
 function draw(x1,y1,x2,y2) 
 {
@@ -46,7 +46,7 @@ if (p1==10 && p2==20 && p3==160 && p4==160)
 {alert('Тест не пройден');}
 }
 </script>
-
+```
 </details>
 <br>
 
