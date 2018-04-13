@@ -36,4 +36,4 @@ UML – унифицированный язык моделирования (Unif
 
 ### Иллюстрация решения (диаграмма UML)
 
-!(https://github.com/lokvest/lokvest.github.io/raw/master/UML.png)
+![](https://github.com/lokvest/lokvest.github.io/raw/master/UML.png)
