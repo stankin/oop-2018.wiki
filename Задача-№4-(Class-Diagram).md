@@ -18,31 +18,19 @@
 <summary>JS-код </summary>
 
 ```
-<!DOCTYPE html>
-<html>
-<head>
-<script>
-//Функция рисования
-var d = function draw(x1,y1,x2,y2) 
-{
-var cx = document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
-x3=x1+x2; y3=y1+y2;
-return[x3,y3];
+//Функция расчёта площади
+function plo(a,b) {
+	return Math.PI*a*b
 }
 //Функция проверки
-var u = function unit_test(xu,yu)
-{
-if (x3==xu && y3==yu) 
-{alert('Тест пройден');}else 
-{alert('Тест не пройден');}
+function unit_test() {
+  var s = 109.95574287564276
+  if (s==plo(5, 7)) {
+    alert('Тест пройден');
+  } else  {
+    alert('Тест не пройден');
+  }
 }
-</script>
-</head>
-<body>
-<input type="button" onclick="d(10,20,160,160)" value="Построить"/>
-<input type="button" onclick="u(170,180)" value="Проверить"/>
-<canvas id="canvas" width="800" height="800">
-</body>
 
 
 ```
