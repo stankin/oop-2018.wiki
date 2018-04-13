@@ -15,7 +15,7 @@
 
 ### Иллюстрация решения (диаграмма UML)
 ![](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML%20N2.jpg)
-![UML диаграмма](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/UML.jpg)
+![UML диаграмма](https://github.com/VarvariucA/VarvariucA.github.io/blob/master/uml.jpg)
 
 ### Описание контрольных примеров (JSON)
 <details>
