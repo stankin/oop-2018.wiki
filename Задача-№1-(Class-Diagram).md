@@ -33,57 +33,32 @@ JSON-код для прямоугольников с текстом<br>
 <summary>JS-код </summary>
 
 ```
-<script>
 <!DOCTYPE html>
 <html>
 <head>
 <script>
-var p1,p2,p3,p4,x3,x4;
 //Функция рисования
-function draw(x1,y1,x2,y2) 
+var d = function draw(x1,y1,x2,y2) 
 {
-p1=x1; p2=y1; p3=x2; p4=y2;
 var cx = document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
+x3=x1+x2; y3=y1+y2;
+return[x3,y3];
 }
 //Функция проверки
-function unit_test()
+var u = function unit_test(xu,yu)
 {
-x3=p1+p3;
-x4=p2+p4;
-if (x3==170 && x4==180) 
+if (x3==xu && y3==yu) 
 {alert('Тест пройден');}else 
 {alert('Тест не пройден');}
 }
 </script>
 </head>
 <body>
-<input type="button" onclick="draw(10,20,160,160)" value="Построить"/>
-<input type="button" onclick="unit_test()" value="Проверить"/>
+<input type="button" onclick="d(10,20,160,160)" value="Построить"/>
+<input type="button" onclick="u(170,180)" value="Проверить"/>
 <canvas id="canvas" width="800" height="800">
 </body>
-</html>
 
-
-
-
-//вариант2
-var p1,p2,p3,p4;
-
-//Функция рисования
-function draw(x1,y1,x2,y2) 
-{
-p1=x1; p2=y1; p3=x2; p4=y2;
-var cx = document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
-}
-
-//Функция проверки
-function unit_test()
-{
-if (p1==10 && p2==20 && p3==160 && p4==160) 
-{alert('Тест пройден');}else 
-{alert('Тест не пройден');}
-}
-</script>
 
 ```
 
