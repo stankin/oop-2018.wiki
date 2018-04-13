@@ -38,28 +38,39 @@ JSON-код для прямоугольников с текстом<br>
 <head>
 <script>
 //Функция рисования
-var d = function draw(x1,y1,x2,y2) 
+var d = function draw() 
 {
-var cx = document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
-x3=x1+x2; y3=y1+y2;
-return[x3,y3];
+  canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
+  var s = document.getElementById('text1').value.split(",");
+  var x1 = parseInt(s[0]);
+  var y1 = parseInt(s[1]);
+  var x2 = parseInt(s[2]);
+  var y2 = parseInt(s[3]);
+  document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
+  x3=x1+x2; y3=y1+y2;
+  return[x3,y3];
 }
 //Функция проверки
 var u = function unit_test(xu,yu)
 {
-if (x3==xu && y3==yu) 
-{alert('Тест пройден');}else 
-{alert('Тест не пройден');}
+  if (x3==xu && y3==yu) 
+{
+  alert('Тест пройден');
+}
+else 
+{
+  alert('Тест не пройден');
+}
 }
 </script>
 </head>
 <body>
-<input type="button" onclick="d(10,20,160,160)" value="Построить"/>
-<input type="button" onclick="u(170,180)" value="Проверить"/>
-<canvas id="canvas" width="800" height="800">
+  <input type="text" id="text1" value="10,20,160,160"> 
+  <input type="button" onclick="d()" value="Построить"/>
+  <input type="button" onclick="u(170,180)" value="Проверить"/>
+  <canvas id="canvas" width="800" height="800">
 </body>
-
-
+</html>
 ```
 
 </details>
