@@ -19,17 +19,6 @@
 
 ### Описание контрольных примеров (JSON)
 <details>
-  <summary>JSON-код </summary>
-JSON-код для прямоугольников с текстом<br>
-"rectangle":<br>
-   [{"UL":"10", "UR":"210", "DL":"60", "DL":"210", "Tx":"P1_1"}, <br>
-    {"UL":"60", "UR":"210", "DL":"110", "DL":"210", "Tx":""},<br>
-    {"UL":"110", "UR":"210", "DL":"160", "DL":"210", "Tx":"F1(C1, F3_O1) = F1_O"}<br>
-]<br>
-}<br>
-</details>
-
-<details>
 <summary>JS-код </summary>
 
 ```
@@ -37,6 +26,20 @@ JSON-код для прямоугольников с текстом<br>
 <html>
 <head>
 <script>
+
+//Функция проверки
+var u = function unit_test(xu,yu)
+{
+  if (x3==xu && y3==yu) 
+{
+  alert('Тест пройден');
+}
+else 
+{
+  alert('Тест не пройден');
+}
+}
+
 //Функция рисования
 var d = function draw() 
 {
@@ -50,18 +53,6 @@ var d = function draw()
   x3=x1+x2; y3=y1+y2;
   return[x3,y3];
 }
-//Функция проверки
-var u = function unit_test(xu,yu)
-{
-  if (x3==xu && y3==yu) 
-{
-  alert('Тест пройден');
-}
-else 
-{
-  alert('Тест не пройден');
-}
-}
 </script>
 </head>
 <body>
@@ -73,6 +64,18 @@ else
 </html>
 ```
 
+</details>
+
+
+<details>
+  <summary>JSON-код </summary>
+JSON-код для прямоугольников с текстом<br>
+"rectangle":<br>
+   [{"UL":"10", "UR":"210", "DL":"60", "DL":"210", "Tx":"P1_1"}, <br>
+    {"UL":"60", "UR":"210", "DL":"110", "DL":"210", "Tx":""},<br>
+    {"UL":"110", "UR":"210", "DL":"160", "DL":"210", "Tx":"F1(C1, F3_O1) = F1_O"}<br>
+]<br>
+}<br>
 </details>
 <br>
 
