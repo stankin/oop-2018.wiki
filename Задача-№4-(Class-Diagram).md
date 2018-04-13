@@ -14,3 +14,22 @@
 * имена выходных стрелок становятся именами типов возвращаемых значений операций (методов)
 ### Иллюстрация решения (диаграмма UML c наследованием)
 ![](https://github.com/Pupka/Pupka.github.io/blob/master/UML%20%D0%9D%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5.png)
+<details>
+<summary>JS-код </summary>
+```
+//Функция расчёта площади
+function plo(a,b) {
+	return Math.PI*a*b
+}
+//Функция проверки
+function unit_test() {
+  var s = 109.95574287564276
+  if (s==plo(5, 7)) {
+    alert('Тест пройден');
+  } else  {
+    alert('Тест не пройден');
+  }
+}
+
+
+```
