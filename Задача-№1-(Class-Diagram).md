@@ -35,6 +35,40 @@ JSON-код для прямоугольников с текстом<br>
 ```
 
 <script>
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+var p1,p2,p3,p4,x3,x4;
+
+//Функция рисования
+function draw(x1,y1,x2,y2) 
+{
+p1=x1; p2=y1; p3=x2; p4=y2;
+var cx = document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
+}
+
+//Функция проверки
+function unit_test()
+{
+x3=p1+p3;
+x4=p2+p4;
+if (x3==170 && x4==180) 
+{alert('Тест пройден');}else 
+{alert('Тест не пройден');}
+}
+</script>
+</head>
+<body>
+<input type="button" onclick="draw(10,20,160,160)" value="Построить"/>
+<input type="button" onclick="unit_test()" value="Проверить"/>
+<canvas id="canvas" width="800" height="800">
+
+</body>
+</html>
+
+
+//вариант2
 var p1,p2,p3,p4;
 
 //Функция рисования
