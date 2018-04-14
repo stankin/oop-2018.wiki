@@ -4,6 +4,7 @@
 * [Аббасова И.И.](https://abbasovai.github.io/), ИДБ-14-12
 * [Самсонова М.](http://github.com/MariaSamsonova/OOP_Lab), ИДБ-14-14
 * [Гуров Иван](https://gurovivan.github.io/), ИДБ-14-14
+* [Нещадин Иван](https://github.com/Exitialis/exitialis.github.io/wiki/Диаграмма-объектов-UML), ИДБ-14-13
 
 ### Постановка задачи: Дополнить модель данными для использования диаграммы объектов (ограничить число экземпляров)
 
