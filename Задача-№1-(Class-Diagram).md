@@ -19,14 +19,14 @@
 
 ### Описание контрольных примеров (JSON)
 <details>
-<summary>JS-код </summary>
+<summary>JS-код. Варварюк. Построение и проверка построения прямоугольника. </summary>
 
 ```
-<!DOCTYPE html>
+<!DOCTYPE html5>
 <html>
 <head>
 <script>
-
+var x3,y3;
 //Функция проверки
 var u = function unit_test(xu,yu)
 {
@@ -39,27 +39,27 @@ else
   alert('Тест не пройден');
 }
 }
-
 //Функция рисования
 var d = function draw() 
 {
-  canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
+  var c = canvas.getContext('2d').clearRect(0, 0, canvas.width, canvas.height);
   var s = document.getElementById('text1').value.split(",");
   var x1 = parseInt(s[0]);
   var y1 = parseInt(s[1]);
   var x2 = parseInt(s[2]);
   var y2 = parseInt(s[3]);
-  document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
+  c = document.getElementById('canvas').getContext('2d').strokeRect(x1,y1,x2,y2);
   x3=x1+x2; y3=y1+y2;
   return[x3,y3];
 }
 </script>
 </head>
 <body>
-  <input type="text" id="text1" value="10,20,160,160"> 
-  <input type="button" onclick="d()" value="Построить"/>
-  <input type="button" onclick="u(170,180)" value="Проверить"/>
-  <canvas id="canvas" width="800" height="800">
+<input type="text" id="text1" value="10,20,160,160"> 
+<input type="button" onclick="d()" value="Построить"/>
+<input type="button" onclick="u(170,180)" value="Проверить"/>
+<br>
+<canvas id="canvas" width="800" height="800">
 </body>
 </html>
 ```
