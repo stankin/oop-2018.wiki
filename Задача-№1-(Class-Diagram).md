@@ -2,6 +2,7 @@
 * [Варварюк А.В.](https://varvariuca.github.io/), ИДБ-14-12
 * [Номерова А.В.](https://annie-kelyas.github.io/), ИДБ-14-12
 * [Игнатьев М.Ю.](https://ignatevm.github.io/), ИДБ-14-12
+* [Матвеев А.С.](https://keklgar.github.io/), ИДБ-14-13
 
 ### Постановка задачи: Преобразовать блоки (activities) F1, F2, F3 к виду диаграммы классов UML (с параметрическими методами)
 
