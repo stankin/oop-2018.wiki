@@ -67,7 +67,8 @@ var d = function draw()
 
 
 <details>
-  <summary>JSON-код </summary>
+<summary>JSON-код </summary>
+
 ```
 JSON-код для прямоугольников с текстом
 "rectangle":
@@ -76,6 +77,7 @@ JSON-код для прямоугольников с текстом
     {"UL":"10", "UR":"120", "DL":"160", "DL":"50", "Tx":"F1(C1, F3_O1) = F1_O"}
 ]
 }
+
 ```
 </details>
 
