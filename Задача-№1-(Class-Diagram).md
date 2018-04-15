@@ -84,9 +84,11 @@ JSON-код для прямоугольников с текстом
 
 <details>
 <summary>JS-код. Номерова. Построение и проверка построения стрелки. </summary>
+
 ```
+
 <html>
-	<head></head>
+	<head>Отрисовочный полигон</head>
 	<script type="text/javascript">
 		
 		var lines;
@@ -220,9 +222,11 @@ JSON-код для прямоугольников с текстом
 
 <details>
 <summary>JSON-код для стрелки</summary>
+
 ```
 {"x" : "25", "y" : "25", "lenght" : "50", "height" : "10"}
 ```
+
 </details>
 
 
