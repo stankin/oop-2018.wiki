@@ -88,7 +88,9 @@ JSON-код для прямоугольников с текстом
 ```
 <html>
 	<title>Отрисовочный полигон</title>
-	<head></head>
+	<head>
+		<meta charset="utf-8">
+	</head>
 	<script type="text/javascript">
 		
 		var lines;
