@@ -86,9 +86,9 @@ JSON-код для прямоугольников с текстом
 <summary>JS-код. Номерова. Построение и проверка построения стрелки. </summary>
 
 ```
-
 <html>
-	<head>Отрисовочный полигон</head>
+	<title>Отрисовочный полигон</title>
+	<head></head>
 	<script type="text/javascript">
 		
 		var lines;
