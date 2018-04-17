@@ -5,6 +5,7 @@
 * [Мартышов Михаил](https://github.com/martishovmmm/martishovmmm.github.io), ИДБ-14-12
 * [Романов Никита](https://github.com/Rolliks-nik/Rolliks-nik.github.io), ИДБ-14-12
 * [Ватаниева Шахноз](https://github.com/Vatanieva/Vatanieva.github.io), ИДБ-14-13
+* [Золотухина Елизавета](https://github.com/lizllizl.github.io), ИДБ-14-13
 
 ### Постановка задачи: Дополнить модель данными для использования диаграммы деятельности (с плавательными дорожками)
 
