@@ -1,7 +1,6 @@
 ### Разработчики:
 * [Адамова Юлия](https://github.com/YuliaAdamova/projectIS), ИДБ-14-14
 * [Репин Станислав](https://github.com/Stasofan/RepositForOOPLab), ИДБ-14-14
-* [Пономарев Артур](https://github.com/Corndoggod/corndoge.github.io), ИДБ-14-14
 
 ### Постановка задачи: Дополнить модель данными для использования метода SWOT-анализа, сделать пример использования
 
