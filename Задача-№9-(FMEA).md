@@ -1,5 +1,6 @@
 ### Разработчики:
 * [Гущина Полина](https://norowaretta.github.io/norowaretta/), ИДБ-14-14
+* [Кусь (агрессивно)](https://github.com/DanMus95/Kus-agressivno-.GitHub.IO/projects), ИДБ-15-14 (2019 год)
 
 ### Постановка задачи: Дополнить модель данными для использования метода FMEA, сделать пример использования
 
@@ -34,3 +35,12 @@ _Существует три основных вида FMEA, определяе�
 
 
 ![](https://github.com/norowaretta/norowaretta/blob/master/fmea-dg.jpg)
+
+Вес возможных ошибок
+
+![](https://raw.githubusercontent.com/Miragencia/Spirt.github.io/master/%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8%20SOD.PNG)
+
+## **FMEA  диаграмма:**
+
+
+![](https://raw.githubusercontent.com/Miragencia/Spirt.github.io/master/Diagram%20FMEA.jpg)
