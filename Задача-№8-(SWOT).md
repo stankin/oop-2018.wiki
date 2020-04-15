@@ -32,138 +32,16 @@ SWOT-анализ — метод стратегического планиров
 ![](https://github.com/ChistyakovaE/ChistyakovaE.github.io/blob/master/%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80.JPG)
 
 ```
-[{
-	"id":1,
-	"name":"making",
-	"top_arrow":
-	[
-		{
-			"name":"Схема",
-			"properties":
-			[
-				{
-					"level":1
-				}
-			]
-		},
-		{
-			"name":"Размер",
-			"properties":
-			[
-				{
-					"lenght":2
-				},
-				{
-					"width":0.3
-				}
-			]
-		}
-	],
-	"bottom_arrow":
-	[
-		{
-			"name":"Девочка",
-			"properties":
-			[
-				{
-					"count":2
-				}
-			]
-		},
-		{
-			"name":"Спицы",
-			"properties":
-			[
-				{
-					"size":3
-				}
-			]
-		},
-	],
-	"left_arrow":
-	[
-		{
-			"name":"Шерсть",
-			"properties":
-			[
-				{
-					"price":1500
-				}
-			]
-		}
-	],
-	"right_arrow":
-	[
-		{
-			"name":"Шарф"
-		}
-	]
-},
-{
-	"id":2,
-	"depends_on":1,
-	"name":"packing",
-	"top_arrow":
-	[
-		{
-			"name":"Заказ",
-			"properties":
-			[
-				{
-					"count":8
-				}
-			]
-		}
-	],
-	"bottom_arrow":
-	[
-		{
-			"name":"Работник склада",
-			"properties":
-			[
-				{
-					"count":2
-				}
-			]
-		},
-		{
-			"name":"Коробка",
-			"properties":
-			[
-				{
-					"capacity":4
-				},
-				{
-					"count":3
-				}
-			]
-		},
-	],
-	"left_arrow":
-	[
-		{
-			"name":"Шарф",
-			"properties":
-			[
-				{
-					"price":3000
-				}
-			]
-		}
-	],
-	"right_arrow":
-	[
-		{
-			"name":"Партия"
-		}
-		"properties":
-		[
-			{
-				"boxes_count":3
-			}
-		]
-	]
-}]
+[
+    {
+        "id": 1,
+        "name": "Известность бренда",
+        "S-O": "Текучесть кадров внутри компании на низких должностях.",
+        "W-O": "Доверие потребителей и гарантированный спрос на продукцию.",
+        "S-T": "Успешное сотрудничество с другими брендами и привлечение аудитории партнеров.",
+        "W-T": "Появление новых и сильных конкурентов."
+    }
+]
 
 ``` 
 <br>
