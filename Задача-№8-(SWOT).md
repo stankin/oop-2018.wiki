@@ -1,11 +1,11 @@
 ### Разработчики [ИДБ-16-05]:
-* [Есипова Анна](https://github.com/YuliaAdamova/projectIS) - Владелец продукта
-* [Лаверычев Максим](https://github.com/Stasofan/RepositForOOPLab) - Мастер
-* [Кулаков Константин](https://github.com/Stasofan/RepositForOOPLab) - Программист
-* [Колгатин Денис](https://github.com/Stasofan/RepositForOOPLab) - Программист
-* [Генен Дарья](https://github.com/Stasofan/RepositForOOPLab) - Аналитик
-* [Чистякова Евгения](https://github.com/Stasofan/RepositForOOPLab) - Тестировщик
-* [Дьяков Александр](https://github.com/Stasofan/RepositForOOPLab) - Архитектор
+* [Есипова Анна](https://github.com/EsipovaA/esipova-page) - Владелец продукта
+* [Лаверычев Максим](https://github.com/LaverychevM/laverychev-page) - Мастер
+* [Кулаков Константин](https://github.com/EniLyks/EniLyks-page) - Программист
+* [Колгатин Денис](https://github.com/DenisKolgatin/KolgatinD) - Программист
+* [Генен Дарья](https://github.com/GenenD/genen2020) - Аналитик
+* [Чистякова Евгения](https://github.com/ChistyakovaE/chistyakova-page) - Тестировщик
+* [Дьяков Александр](https://github.com/diakovav/diakovav-page) - Архитектор
 
 ### Постановка задачи: Дополнить модель данными для использования метода SWOT-анализа, сделать пример использования
 
