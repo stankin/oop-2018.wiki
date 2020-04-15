@@ -1,6 +1,11 @@
-### Разработчики:
-* [Адамова Юлия](https://github.com/YuliaAdamova/projectIS), ИДБ-14-14
-* [Репин Станислав](https://github.com/Stasofan/RepositForOOPLab), ИДБ-14-14
+### Разработчики [ИДБ-16-05]:
+* [Есипова Анна](https://github.com/YuliaAdamova/projectIS) - Владелец продукта
+* [Лаверычев Максим](https://github.com/Stasofan/RepositForOOPLab) - Мастер
+* [Кулаков Константин](https://github.com/Stasofan/RepositForOOPLab) - Программист
+* [Колгатин Денис](https://github.com/Stasofan/RepositForOOPLab) - Программист
+* [Генен Дарья](https://github.com/Stasofan/RepositForOOPLab) - Аналитик
+* [Чистякова Евгения](https://github.com/Stasofan/RepositForOOPLab) - Тестировщик
+* [Дьяков Александр](https://github.com/Stasofan/RepositForOOPLab) - Архитектор
 
 ### Постановка задачи: Дополнить модель данными для использования метода SWOT-анализа, сделать пример использования
 
