@@ -40,4 +40,4 @@ UML – унифицированный язык моделирования (Unif
 ![](https://github.com/lokvest/lokvest.github.io/raw/master/UML.png)
 
 Пример родственного проекта:
-[json-->XML конвертер](https://github.com/stankin/oop-model/wiki/Json-to-XML)
+[json-->XML конвертер](https://github.com/stankin/oop-model/wiki/Json-to-XML) (Требуется программная реализация)
